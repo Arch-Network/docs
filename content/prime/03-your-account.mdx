@@ -1,0 +1,63 @@
+---
+title: Your account
+description: "Everything you hold, earn and owe sits in one account. Every balance counts towards every service, and one number, Spendable, shows how much more you can borrow."
+---
+
+## Every balance counts
+
+Every balance in the account counts towards what you can borrow, at its own weight. That includes balances that are earning and positions you've bought with borrowed funds. So the money that earns also supports your borrowing, and anything you buy with a loan becomes collateral too.
+
+{/* TBC: Confirm whether trading on margin shares collateral with the rest of the account; see /prime/04-trade. */}
+
+## Two numbers
+
+- **Account value** is what everything in the account is worth, less what you owe.
+- **Spendable** is how much more you can borrow right now.
+
+Each asset counts towards Spendable at a weight set by the risk engine, reflecting how volatile it is, how certain enforcement against it is, and how quickly it can be turned back into repayment. Anything borrowed counts against it.
+
+For example, [aBTC](/assets/03-abtc) counts at 65% for borrowing and 75% before a closeout is triggered. On $10,000 of aBTC you can borrow up to $6,500 of [archUSD](/assets/01-archusd), and the account only becomes eligible for closeout if debt rises above 75% of the aBTC's value.
+
+{/* TBC: Confirm launch weights for every supported asset. */}
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-03-borrowing-power-light.svg"
+    darkSrc="/diagrams/dg-03-borrowing-power-dark.svg"
+    alt="How borrowing power is worked out: on $10,000 of aBTC, 65% ($6,500) is the borrowing limit and 75% is the closeout threshold; borrowing limit minus what you have borrowed equals Spendable"
+  />
+</div>
+
+Spendable is recomputed continuously from marks and weights, and it can fall without you doing anything. It is not a credit line.
+
+## All your assets in one view
+
+The account shows every balance, what each is earning, what you owe and how close the account is to its thresholds, so you no longer track positions across several venues.
+
+{/* TBC: Add account view screenshot once the UI is final. */}
+
+## Getting out
+
+Close one position or everything in one action. There are three ways out of a deployed position:
+
+- **Sell it.** Fast but conditional. It realizes market price, not NAV, and the two diverge most under stress.
+- **Redeem it with the strategy.** Slow but contractual, on the strategy's terms.
+- **Repay and withdraw.** Repay from outside funds, then withdraw your assets.
+
+Multi-step exits run as resumable plans, so an interrupted exit picks up where it stopped. Withdraw to any address.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-06-three-ways-out-light.svg"
+    darkSrc="/diagrams/dg-06-three-ways-out-dark.svg"
+    alt="Three ways out: Sell (fast, market price), Redeem (slower, contractual terms), and Repay and withdraw (from outside funds)"
+  />
+</div>
+
+A withdrawal that would leave the account below the initial requirement is refused before Arch Network authorizes it.
+
+## Related
+
+- [Trade](/prime/04-trade), [Earn](/prime/05-earn), [Borrow](/prime/06-borrow), [Boost](/prime/07-boost)
+- [How it works](/prime/10-how-it-works): the mechanics behind each action
+- [Iron Wall: risk engine and closeouts](/prime/11-iron-wall)

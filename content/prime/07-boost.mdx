@@ -1,0 +1,53 @@
+---
+title: Boost
+description: "Boost multiplies your yield with a single signature. It runs the leverage loop for you, and a Boost position closes out based on the strategy's value, not on a brief wick in the market price."
+---
+
+{/* TBC: Confirm Boost leverage ceiling (5.0x vs 10x) and confirm whether the loop borrows archUSD into Prime BTC / Prime Dollar or borrows BTC to hold more Prime BTC. */}
+
+## How it works
+
+Boost borrows [archUSD](/assets/01-archusd), deploys it into [Prime BTC or Prime Dollar](/assets/02-prime-btc-and-prime-dollar), counts the result as collateral, and repeats until it reaches your target. If any step fails, nothing happens. Before you sign, the app shows your net APY after fees and the point at which the position would close.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-04-how-boost-works-light.svg"
+    darkSrc="/diagrams/dg-04-how-boost-works-dark.svg"
+    alt="How Boost works inside one signature and the account boundary: Deposit, Borrow archUSD, Deploy into Prime BTC, Receipt counts as collateral, Repeat to target"
+  />
+</div>
+
+## How far you can lever
+
+**The ceiling is 5.0×**, set from the strategy's drawdown history. At target leverage λ, a fall of 1 / λ in the strategy's value exhausts your equity:
+
+| Leverage | Fall that exhausts equity |
+| --- | --- |
+| 2.0× | 50% |
+| 3.0× | 33% |
+| 4.0× | 25% |
+| 5.0× | 20% |
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-05-leverage-impairment-light.svg"
+    darkSrc="/diagrams/dg-05-leverage-impairment-dark.svg"
+    alt="Bar chart showing the fall in strategy value that exhausts equity: 50% at 2.0x, 33% at 3.0x, 25% at 4.0x, and 20% at 5.0x"
+  />
+</div>
+
+## When a Boost position closes
+
+In a Boosted account the strategy, not Bitcoin's price, is usually what reaches your equity first. A Boost position closes out on the strategy's net asset value at a NAV report, not on a wick in Bitcoin's price. The app shows the trigger, the next report time and how far away it is. The liquidation fee is 2%.
+
+{/* TBC: Confirm liquidation fee (2%). */}
+
+## What can make NAV fall
+
+The strategies are market-neutral, but market-neutral books lose money: related exposures diverge, spreads widen, hedges are imperfect, and a venue can halt while a position is open. See [Prime BTC and Prime Dollar](/assets/02-prime-btc-and-prime-dollar).
+
+## Related
+
+- [Structured products](/prime/08-structured-products)
+- [How it works](/prime/10-how-it-works): the atomic bundle behind Boost
+- [Risk overview](/prime/13-risk)

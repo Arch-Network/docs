@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 470" width="100%" role="img" aria-label="Where everything sits: hub-and-spoke map from Your account to Your collateral, Validator set, Upgrade authority, archUSD reserves, Prime assets, and Velox">
+  <title>Where everything sits: hub-and-spoke map from Your account to Your collateral, Validator set, Upgrade authority, archUSD reserves, Prime assets, and Velox</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C77B0" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8C7EFF" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F2B961" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="468" rx="16" fill="#1C1940" stroke="#38346D" stroke-width="1.5" />
+  <text x="540" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="#BCB8D6">WHERE EVERYTHING SITS</text>
+  <line x1="540" y1="240" x2="354" y2="106" stroke="#7C77B0" stroke-width="1.8" />
+  <line x1="540" y1="240" x2="726" y2="106" stroke="#7C77B0" stroke-width="1.8" />
+  <line x1="540" y1="240" x2="354" y2="240" stroke="#7C77B0" stroke-width="1.8" />
+  <line x1="540" y1="240" x2="726" y2="240" stroke="#7C77B0" stroke-width="1.8" />
+  <line x1="540" y1="240" x2="354" y2="374" stroke="#7C77B0" stroke-width="1.8" />
+  <line x1="540" y1="240" x2="726" y2="374" stroke="#7C77B0" stroke-width="1.8" />
+  <rect x="438" y="196" width="204" height="88" rx="16" fill="#8C7EFF" />
+  <text x="540" y="236" text-anchor="middle" font-size="17" font-weight="700" fill="#171436">Your account</text>
+  <text x="540" y="259" text-anchor="middle" font-size="12" fill="#171436" opacity="0.9">Wallet signs every move</text>
+  <rect x="44" y="58" width="310" height="96" rx="12" fill="#2C2768" stroke="#6F62FA" stroke-width="1.5" />
+  <text x="64" y="90" font-size="15" font-weight="700" fill="#F8F8FC">Your collateral</text>
+  <text x="64" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Held at its own address under</text>
+  <text x="64" y="133" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">the account's spending policy</text>
+  <rect x="726" y="58" width="310" height="96" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="746" y="90" font-size="15" font-weight="700" fill="#F8F8FC">Validator set</text>
+  <text x="746" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Operated by Arch at launch;</text>
+  <text x="746" y="133" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">threshold signatures (FROST + ROAST)</text>
+  <rect x="44" y="192" width="310" height="96" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="64" y="224" font-size="15" font-weight="700" fill="#F8F8FC">Upgrade authority</text>
+  <text x="64" y="248" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Controls the programs that</text>
+  <text x="64" y="267" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">enforce spending conditions</text>
+  <rect x="726" y="192" width="310" height="96" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="746" y="224" font-size="15" font-weight="700" fill="#F8F8FC">archUSD reserves</text>
+  <text x="746" y="248" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">1:1 USDC held in custody</text>
+  <text x="746" y="267" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">at BitGo and Copper</text>
+  <rect x="44" y="326" width="310" height="96" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="64" y="358" font-size="15" font-weight="700" fill="#F8F8FC">Prime assets</text>
+  <text x="64" y="382" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Held with the counterparties</text>
+  <text x="64" y="401" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">the strategies trade through</text>
+  <rect x="726" y="326" width="310" height="96" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="746" y="358" font-size="15" font-weight="700" fill="#F8F8FC">Velox</text>
+  <text x="746" y="382" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Runs the strategies and</text>
+  <text x="746" y="401" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">executes closeouts</text>
+</svg>

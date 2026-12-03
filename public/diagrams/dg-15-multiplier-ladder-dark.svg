@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="100%" role="img" aria-label="Multiplier ladder: three steps — Deposit (base), + Borrow, and + Boost">
+  <title>Multiplier ladder: three steps — Deposit (base), + Borrow, and + Boost</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C77B0" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8C7EFF" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F2B961" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="288" rx="16" fill="#1C1940" stroke="#38346D" stroke-width="1.5" />
+  <text x="48" y="42" font-size="15" font-weight="600" fill="#BCB8D6">MULTIPLIER LADDER</text>
+  <rect x="72" y="178" width="240" height="74" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="96" y="214" font-size="18" font-weight="700" fill="#F8F8FC">Deposit</text>
+  <text x="96" y="236" font-size="13" fill="#BCB8D6" opacity="0.9">Base rate</text>
+  <line x1="322" y1="202" x2="350" y2="166" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="360" y="122" width="240" height="130" rx="12" fill="#2C2768" stroke="#6F62FA" stroke-width="1.5" />
+  <text x="384" y="158" font-size="18" font-weight="700" fill="#F8F8FC">+ Borrow</text>
+  <text x="384" y="180" font-size="13" fill="#BCB8D6" opacity="0.9">Higher multiplier</text>
+  <line x1="610" y1="146" x2="638" y2="110" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="648" y="66" width="240" height="186" rx="12" fill="#8C7EFF" stroke="#8C7EFF" stroke-width="1.5" />
+  <text x="672" y="102" font-size="18" font-weight="700" fill="#171436">+ Boost</text>
+  <text x="672" y="124" font-size="13" fill="#171436" opacity="0.9">Top multiplier</text>
+  <line x1="56" y1="252" x2="904" y2="252" stroke="#7C77B0" stroke-width="1.5" />
+  <text x="480" y="274" text-anchor="middle" font-size="13" fill="#BCB8D6">Combining actions moves an account up the points multiplier ladder</text>
+</svg>

@@ -1,0 +1,25 @@
+---
+title: Why Arch Prime has its own chain
+description: "Arch Prime could have been built from existing lending markets, vaults and stablecoins on someone else's chain. It runs on Arch Network instead, because that chain does three things a shared chain can't, and each one lets your account borrow more against the same collateral."
+---
+
+**It puts risk first.** Arch Network processes transactions that carry risk before those that don't, so a closeout never waits behind unrelated activity when it matters most.
+
+**It keeps the account in one system.** Lending, the dollar, trading and settlement run together instead of as separate protocols that can't see each other, so the whole account is priced and protected together.
+
+**It closes positions itself.** Arch Prime runs the closeout and repays lenders in [archUSD](/assets/01-archusd), the dollar Arch Network issues, without waiting for an outside buyer.
+
+That is why Arch Prime can lend more against the same collateral. On a shared chain, it would have to hold capital back in case a closeout got stuck.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-19-the-stack-light.svg"
+    darkSrc="/diagrams/dg-19-the-stack-dark.svg"
+    alt="The Arch stack from top to bottom: Arch Prime, Iron Wall (risk engine), Credit layer, archUSD, PropAMM and Velox, Arch Network, and Bitcoin settlement"
+  />
+</div>
+
+## Related
+
+- [Why a purpose-built chain](/arch-network/why-a-purpose-built-chain): the full argument
+- [Iron Wall: risk engine and closeouts](/prime/11-iron-wall)

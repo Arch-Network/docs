@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 230" width="100%" role="img" aria-label="Account health zones: Healthy, Cannot borrow more (initial), and Closeout (maintenance)">
+  <title>Account health zones: Healthy, Cannot borrow more (initial), and Closeout (maintenance)</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8D8776" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4E3AF1" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B96E12" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1038" height="228" rx="16" fill="#F8F5E6" stroke="#DDD5B8" stroke-width="1.5" />
+  <text x="56" y="40" font-size="15" font-weight="600" fill="#59554B">ACCOUNT HEALTH ZONES</text>
+  <rect x="56" y="94" width="928" height="52" rx="10" fill="#FBF0DC" stroke="#E0B46C" stroke-width="1.5" />
+  <rect x="56" y="94" width="723" height="52" fill="#EDE8D6" />
+  <rect x="56" y="94" width="482" height="52" rx="10" fill="#4E3AF1" />
+  <rect x="528" y="94" width="10" height="52" fill="#4E3AF1" />
+  <text x="297" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Healthy</text>
+  <text x="658" y="125" text-anchor="middle" font-size="14" font-weight="600" fill="#181818">No new borrow</text>
+  <text x="881" y="125" text-anchor="middle" font-size="14" font-weight="600" fill="#B96E12">Closeout</text>
+  <line x1="538" y1="76" x2="538" y2="164" stroke="#4E3AF1" stroke-width="2.5" />
+  <text x="538" y="68" text-anchor="middle" font-size="13" font-weight="600" fill="#3824D6">Cannot borrow more (initial)</text>
+  <line x1="779" y1="76" x2="779" y2="164" stroke="#B96E12" stroke-width="2.5" />
+  <text x="779" y="68" text-anchor="middle" font-size="13" font-weight="600" fill="#B96E12">Closeout (maintenance)</text>
+  <text x="56" y="190" font-size="13" fill="#59554B">Weighted assets ≥ weighted liabilities (initial)</text>
+  <text x="984" y="190" text-anchor="end" font-size="13" fill="#59554B">Maintenance health ≤ 0</text>
+</svg>

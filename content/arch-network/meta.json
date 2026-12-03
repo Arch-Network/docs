@@ -1,6 +1,10 @@
 {
   "title": "Arch Network",
   "pages": [
+    "introduction",
+    "network-overview",
+    "the-arch-unlock",
+    "why-a-purpose-built-chain",
     "overview",
     "how-arch-works",
     "the-deterministic-stack",

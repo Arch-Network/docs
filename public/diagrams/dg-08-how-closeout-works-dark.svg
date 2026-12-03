@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" width="100%" role="img" aria-label="Iron Wall closeout flow in under 3 seconds: Breach, Priority lane, Collateral taken at a discount, Velox sells across ~60 venues, archUSD minted against proceeds, Lenders repaid. What remains stays with you.">
+  <title>Iron Wall closeout flow in under 3 seconds: Breach, Priority lane, Collateral taken at a discount, Velox sells across ~60 venues, archUSD minted against proceeds, Lenders repaid. What remains stays with you.</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C77B0" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8C7EFF" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F2B961" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="438" rx="16" fill="#1C1940" stroke="#38346D" stroke-width="1.5" />
+  <rect x="32" y="24" width="110" height="28" rx="14" fill="#8C7EFF" />
+  <text x="87" y="43" text-anchor="middle" font-size="13" font-weight="700" fill="#171436">Iron Wall</text>
+  <line x1="162" y1="38" x2="1044" y2="38" stroke="#8C7EFF" stroke-width="2" />
+  <rect x="490" y="24" width="160" height="28" rx="14" fill="#322C75" stroke="#6F62FA" stroke-width="1" />
+  <text x="570" y="43" text-anchor="middle" font-size="13" font-weight="700" fill="#CFC8FF">Under 3 seconds</text>
+  <circle cx="1044" cy="38" r="5" fill="#8C7EFF" />
+  <rect x="32" y="82" width="310" height="114" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <circle cx="58" cy="110" r="13" fill="#8C7EFF" />
+  <text x="58" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">1</text>
+  <text x="80" y="115" font-size="15" font-weight="700" fill="#F8F8FC">Breach</text>
+  <text x="52" y="148" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Maintenance health falls to</text>
+  <text x="52" y="167" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">zero or below; detected onchain</text>
+  <line x1="348" y1="139" x2="379" y2="139" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="385" y="82" width="310" height="114" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <circle cx="411" cy="110" r="13" fill="#8C7EFF" />
+  <text x="411" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">2</text>
+  <text x="433" y="115" font-size="15" font-weight="700" fill="#F8F8FC">Priority lane</text>
+  <text x="405" y="148" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Enters reserved chain lane,</text>
+  <text x="405" y="167" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">ahead of non-risk transactions</text>
+  <line x1="701" y1="139" x2="732" y2="139" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="738" y="82" width="310" height="114" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <circle cx="764" cy="110" r="13" fill="#8C7EFF" />
+  <text x="764" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">3</text>
+  <text x="786" y="115" font-size="15" font-weight="700" fill="#F8F8FC">Collateral taken at a discount</text>
+  <text x="758" y="148" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Possession in ~300ms,</text>
+  <text x="758" y="167" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">finality in two blocks</text>
+  <rect x="32" y="232" width="310" height="114" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <circle cx="58" cy="260" r="13" fill="#8C7EFF" />
+  <text x="58" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">4</text>
+  <text x="80" y="265" font-size="15" font-weight="700" fill="#F8F8FC">Velox sells across ~60 venues</text>
+  <text x="52" y="298" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Sales and hedges spread so no</text>
+  <text x="52" y="317" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">single order book takes full size</text>
+  <line x1="348" y1="289" x2="379" y2="289" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="385" y="232" width="310" height="114" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <circle cx="411" cy="260" r="13" fill="#8C7EFF" />
+  <text x="411" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">5</text>
+  <text x="433" y="265" font-size="15" font-weight="700" fill="#F8F8FC">archUSD minted against proceeds</text>
+  <text x="405" y="298" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Minted 1:1 against known</text>
+  <text x="405" y="317" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">dollar proceeds across venues</text>
+  <line x1="701" y1="289" x2="732" y2="289" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="738" y="232" width="310" height="114" rx="12" fill="#2C2768" stroke="#6F62FA" stroke-width="1.5" />
+  <circle cx="764" cy="260" r="13" fill="#8C7EFF" />
+  <text x="764" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="#171436">6</text>
+  <text x="786" y="265" font-size="15" font-weight="700" fill="#F8F8FC">Lenders repaid</text>
+  <text x="758" y="298" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">Lending pool repaid in archUSD,</text>
+  <text x="758" y="317" text-anchor="start" font-size="13" font-weight="400" fill="#BCB8D6">the unit debt was owed in</text>
+  <path d="M 893 196 L 893 214 L 187 214 L 187 228" fill="none" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <rect x="32" y="368" width="1016" height="44" rx="10" fill="#2C295F" stroke="#524D8E" stroke-width="1" />
+  <text x="540" y="395" text-anchor="middle" font-size="14" font-weight="600" fill="#F8F8FC">What remains after debt and the closeout fee stays with you.</text>
+</svg>
