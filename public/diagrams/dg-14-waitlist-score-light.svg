@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 210" width="100%" role="img" aria-label="Waitlist score breakdown: five capped parts — Experience, Pre-deposit, Referrals, Sharing, and Username">
+  <title>Waitlist score breakdown: five capped parts — Experience, Pre-deposit, Referrals, Sharing, and Username</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8D8776" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4E3AF1" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B96E12" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1038" height="208" rx="16" fill="#F8F5E6" stroke="#DDD5B8" stroke-width="1.5" />
+  <text x="48" y="42" font-size="15" font-weight="600" fill="#59554B">WAITLIST SCORE BREAKDOWN</text>
+  <text x="992" y="42" text-anchor="end" font-size="13" fill="#59554B">Every part is capped</text>
+  <rect x="48" y="72" width="180" height="74" rx="10" fill="#EFECFD" stroke="#B8AFF7" stroke-width="1.5" />
+  <line x1="222" y1="82" x2="222" y2="136" stroke="#4E3AF1" stroke-width="3" stroke-linecap="round" />
+  <text x="64" y="104" font-size="15" font-weight="700" fill="#181818">Experience</text>
+  <text x="64" y="126" font-size="12" fill="#59554B">Wallet history</text>
+  <rect x="239" y="72" width="180" height="74" rx="10" fill="#EFECFD" stroke="#B8AFF7" stroke-width="1.5" />
+  <line x1="413" y1="82" x2="413" y2="136" stroke="#4E3AF1" stroke-width="3" stroke-linecap="round" />
+  <text x="255" y="104" font-size="15" font-weight="700" fill="#181818">Pre-deposit</text>
+  <text x="255" y="126" font-size="12" fill="#59554B">Bands by size</text>
+  <rect x="430" y="72" width="180" height="74" rx="10" fill="#FFFFFF" stroke="#D8D0B6" stroke-width="1.5" />
+  <line x1="604" y1="82" x2="604" y2="136" stroke="#4E3AF1" stroke-width="3" stroke-linecap="round" />
+  <text x="446" y="104" font-size="15" font-weight="700" fill="#181818">Referrals</text>
+  <text x="446" y="126" font-size="12" fill="#59554B">Qualifying</text>
+  <rect x="621" y="72" width="180" height="74" rx="10" fill="#FFFFFF" stroke="#D8D0B6" stroke-width="1.5" />
+  <line x1="795" y1="82" x2="795" y2="136" stroke="#4E3AF1" stroke-width="3" stroke-linecap="round" />
+  <text x="637" y="104" font-size="15" font-weight="700" fill="#181818">Sharing</text>
+  <text x="637" y="126" font-size="12" fill="#59554B">One-off</text>
+  <rect x="812" y="72" width="180" height="74" rx="10" fill="#FFFFFF" stroke="#D8D0B6" stroke-width="1.5" />
+  <line x1="986" y1="82" x2="986" y2="136" stroke="#4E3AF1" stroke-width="3" stroke-linecap="round" />
+  <text x="828" y="104" font-size="15" font-weight="700" fill="#181818">Username</text>
+  <text x="828" y="126" font-size="12" fill="#59554B">One-off</text>
+  <text x="48" y="178" font-size="13" fill="#59554B">Cap markers show that no single action alone can reach the top of the waitlist.</text>
+</svg>

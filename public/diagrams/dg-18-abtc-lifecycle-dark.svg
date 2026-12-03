@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="100%" role="img" aria-label="aBTC lifecycle: Bitcoin in your wallet, Committed to spending conditions, Shown as aBTC in your account, Withdrawn when health permits">
+  <title>aBTC lifecycle: Bitcoin in your wallet, Committed to spending conditions, Shown as aBTC in your account, Withdrawn when health permits</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C77B0" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8C7EFF" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F2B961" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="378" rx="16" fill="#1C1940" stroke="#38346D" stroke-width="1.5" />
+  <rect x="330" y="44" width="300" height="74" rx="12" fill="#3A2F2A" stroke="#8F6D3C" stroke-width="1.5" />
+  <text x="480" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F8FC">Bitcoin in your wallet</text>
+  <text x="480" y="98" text-anchor="middle" font-size="13" fill="#BCB8D6">Moves on your signature</text>
+  <rect x="610" y="156" width="306" height="74" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="763" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F8FC">Committed to spending conditions</text>
+  <text x="763" y="210" text-anchor="middle" font-size="13" fill="#BCB8D6">Posted as collateral</text>
+  <rect x="330" y="268" width="300" height="74" rx="12" fill="#2C2768" stroke="#6F62FA" stroke-width="1.5" />
+  <text x="480" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F8FC">Shown as aBTC in your account</text>
+  <text x="480" y="322" text-anchor="middle" font-size="13" fill="#BCB8D6">Counts towards Spendable</text>
+  <rect x="44" y="156" width="306" height="74" rx="12" fill="#242152" stroke="#484382" stroke-width="1.5" />
+  <text x="197" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F8FC">Withdrawn when health permits</text>
+  <text x="197" y="210" text-anchor="middle" font-size="13" fill="#BCB8D6">Released to an address you choose</text>
+  <path d="M 630 81 Q 760 81 763 148" fill="none" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <path d="M 763 230 Q 760 305 638 305" fill="none" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <path d="M 330 305 Q 200 305 197 238" fill="none" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <path d="M 197 156 Q 200 81 322 81" fill="none" stroke="#8C7EFF" stroke-width="2" marker-end="url(#arrow-accent)" />
+  <text x="480" y="197" text-anchor="middle" font-size="14" font-weight="700" fill="#BCB8D6">aBTC lifecycle</text>
+</svg>

@@ -1,0 +1,97 @@
+---
+title: "Iron Wall: risk engine and closeouts"
+description: "Iron Wall is Arch Prime's risk engine, built to hold steady when the market doesn't. It measures every account as a whole, and when an account must be closed out, Arch Prime runs the closeout itself instead of waiting for an outside liquidator to sell into a falling market."
+---
+
+{/* TBC: Confirm Iron Wall as a public name (if not cleared, revert title to "Risk engine and closeouts"). Also confirm whether the $100,000 taken at $97,000 example can be published externally. */}
+
+## What Iron Wall is made of
+
+Iron Wall is the set of systems Arch built or acquired so that lending, the dollar, trading and settlement sit in one place and are managed together:
+
+| Part | What it does |
+| --- | --- |
+| **The chain** | Sequences closeouts ahead of everything that carries no risk, and settles in one atomic state transition |
+| **The credit layer** | One account per user, one health number across every balance |
+| **[archUSD](/assets/01-archusd)** | The dollar the debt is owed in, minted against settled proceeds, so Arch never has to look for outside stablecoins to repay lenders |
+| **PropAMM** | Arch's own quoting and routing engine, the counterparty of first resort in a closeout |
+| **Velox** | Arch's trading desk, which sells and hedges collateral across roughly 60 venues |
+
+## Account health
+
+Health is weighted assets minus weighted liabilities, across everything the account holds and owes. Two thresholds matter:
+
+- **Initial.** Checked when risk increases, such as a borrow or a withdrawal. An action that would leave weighted assets below weighted liabilities is refused.
+- **Maintenance.** The closeout threshold. When maintenance health falls to zero or below, the account is eligible for closeout. It uses real-time prices.
+
+Risk is additive: each asset adds to weighted assets and each borrow adds to weighted liabilities. See [How it works](/prime/10-how-it-works) for the formulas.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-07-account-health-zones-light.svg"
+    darkSrc="/diagrams/dg-07-account-health-zones-dark.svg"
+    alt="Account health zones: Healthy, Cannot borrow more (initial), and Closeout (maintenance)"
+  />
+</div>
+
+## How a closeout works
+
+A closeout follows fixed rules. No one at Arch Prime decides whether an account is closed out, and no one can stop it.
+
+1. **Breach.** Maintenance health falls to zero or below, and the risk engine sees it onchain as it happens.
+2. **Priority.** The closeout enters a reserved lane on Arch Network, ahead of transactions that carry no risk. There is no fee auction and no mempool exposure.
+3. **Taking the collateral.** Arch Prime takes the collateral at a set discount to market; for example, $100,000 of collateral taken at $97,000. Possession takes about 300 milliseconds, with finality in two blocks.
+4. **Selling across venues.** Velox, Arch's trading desk, sells the collateral across roughly 60 venues and hedges where needed, so no single order book absorbs the full size and the collateral keeps as much of its value as possible.
+5. **Minting archUSD.** Once sold, the dollar proceeds are known to exist across those venues, even before they are consolidated. archUSD is minted one-for-one against them.
+6. **Repaying lenders.** The lending pool is repaid in archUSD, the unit the debt was denominated in.
+
+{/* TBC: Confirm the $100,000 taken at $97,000 example and reconcile closeout mint/repayment ordering with the DeFi 2.0 narrative. */}
+
+From breach to repayment, this runs in under three seconds and applies to any collateral, not only Bitcoin. What remains after the debt and the closeout fee stays in the account.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-08-how-closeout-works-light.svg"
+    darkSrc="/diagrams/dg-08-how-closeout-works-dark.svg"
+    alt="Iron Wall closeout flow in under 3 seconds: Breach, Priority lane, Collateral taken at a discount, Velox sells across ~60 venues, archUSD minted against proceeds, Lenders repaid. What remains stays with you."
+  />
+</div>
+
+## Unwind order
+
+Positions close in a fixed order. Deployed strategy positions are rank 1, because that is where the levered risk sits. Bitcoin is rank 99, and is only unwound if everything ahead of it did not restore health. Collateral is never rehypothecated.
+
+{/* TBC: Confirm where other supported assets sit in the unwind order. */}
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-09-unwind-order-light.svg"
+    darkSrc="/diagrams/dg-09-unwind-order-dark.svg"
+    alt="Unwind order: Strategy positions (rank 1) close first, followed by other collateral, then Bitcoin (rank 99) last"
+  />
+</div>
+
+## Why it is built this way
+
+In most lending protocols, outside liquidators repay the debt, take the collateral at a discount and sell it straight into the market. That works in normal conditions. In a crash, thousands of those sales hit the same thin order books at once, prices gap down, and more accounts cross their limits. On 10 October 2025, about $19 billion was liquidated across crypto in a single day. The bigger the loan book, the less of it the market can absorb. Iron Wall's closeout begins on time, in a known order, and does not depend on anyone arriving to buy.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-10-typical-vs-iron-wall-light.svg"
+    darkSrc="/diagrams/dg-10-typical-vs-iron-wall-dark.svg"
+    alt="Comparison of a typical cascading liquidation into one order book versus an Iron Wall closeout taken onto Arch's book, sold across ~60 venues, and repaid in archUSD"
+  />
+</div>
+
+## What this does not do
+
+- **It does not remove market risk.** Prices can fall, and a strategy can lose value, faster than priority ordering can help.
+- **It does not set the price.** Closeout begins on time; the price it completes at is the market's.
+- **It does not guarantee full repayment.** A closeout can leave a shortfall, which is a credit loss to lenders and can be socialized at bankruptcy.
+
+## Related
+
+- [How it works](/prime/10-how-it-works)
+- [Risk overview](/prime/13-risk)
+- [archUSD](/assets/01-archusd)
+- [The capital dilemma: DeFi 2.0](/learn/the-capital-dilemma): why lending at scale needs this structure

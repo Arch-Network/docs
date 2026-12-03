@@ -1,0 +1,52 @@
+---
+title: Custody and transparency
+description: "You stay in control of your assets: your wallet signs every move. Collateral is held per account at its own address, never pooled with anyone else's, and it moves only under the account's spending policy: withdrawal when health permits, enforcement when it does not."
+---
+
+{/* TBC: Reconcile aBTC custody wording and arch.network claims ("your assets are never held by Arch", "self-custody by default") with the points of trust listed below. */}
+
+## Your wallet signs every move
+
+Every action you take is signed by your wallet, with no session keys or delegates, and each signature shows a decoded preview of what you are approving. You can withdraw to any address.
+
+## How enforcement works
+
+Movements of collateral are authorized by a threshold of Arch Network validators using FROST and ROAST signatures. No single party, Arch included, can move collateral alone or stop a closeout.
+
+## Transparency you can check
+
+| What | What you can check |
+| --- | --- |
+| **Live reserves** | The [archUSD](/assets/01-archusd) reserve, published live and labelled by who vouches for each figure. See [Proof of reserves](/prime/15-proof-of-reserves) |
+| **Open formulas** | Every cap and fee can be recomputed from published inputs |
+| **Audited code** | Programs are audited, and upgrades are timelocked behind a multisig |
+| **Every key** | The [Risk page](/prime/14-risk-page) lists every key Arch holds and what it can and cannot do |
+| **Your statement** | Every balance reconciles to $0.00 unexplained. See [Statements](/prime/16-statements) |
+
+{/* TBC: Add link to published formula inputs; confirm auditors, timelock length, and multisig signers for upgrade authority. */}
+
+## Where trust remains
+
+| Point of trust | What it can do |
+| --- | --- |
+| **Validator set** | Operated by Arch at launch. A group controlling more than the signing threshold could authorize transactions the rules do not permit |
+| **Upgrade authority** | Can change the programs that enforce spending conditions |
+| **archUSD custodians** | BitGo and Copper hold the reserve behind archUSD |
+| **Prime assets** | Held with the counterparties the strategies trade through |
+| **Velox** | Runs the strategies and executes closeouts |
+
+Each is listed on the [Risk page](/prime/14-risk-page).
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-11-where-everything-sits-light.svg"
+    darkSrc="/diagrams/dg-11-where-everything-sits-dark.svg"
+    alt="Where everything sits: hub-and-spoke map connecting Your account to Your collateral, Validator set, Upgrade authority, archUSD reserves, Prime assets, and Velox"
+  />
+</div>
+
+## Related
+
+- [Risk page](/prime/14-risk-page)
+- [Welcome to Arch Prime](/prime/01-welcome)
+- [Risk overview](/prime/13-risk)

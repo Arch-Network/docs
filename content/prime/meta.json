@@ -1,13 +1,26 @@
 {
   "title": "Arch Prime",
   "pages": [
-    "01-what-arch-prime-is",
-    "02-how-it-works",
-    "03-why-a-purpose-built-chain",
-    "04-archusd",
-    "05-prime-btc-and-prime-dollar",
-    "06-risk",
-    "07-how-arch-prime-makes-money",
-    "08-glossary"
+    "01-welcome",
+    "02-getting-started",
+    "03-your-account",
+    "04-trade",
+    "05-earn",
+    "06-borrow",
+    "07-boost",
+    "08-structured-products",
+    "09-spend",
+    "10-how-it-works",
+    "11-iron-wall",
+    "12-why-its-own-chain",
+    "13-risk",
+    "14-risk-page",
+    "15-proof-of-reserves",
+    "16-statements",
+    "17-custody-and-transparency",
+    "18-rewards-and-the-waitlist",
+    "19-fees",
+    "20-faq",
+    "21-glossary"
   ]
 }

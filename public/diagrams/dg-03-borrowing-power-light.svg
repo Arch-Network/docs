@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 290" width="100%" role="img" aria-label="How borrowing power is worked out: $10,000 of aBTC gives 65% ($6,500) borrowing capacity, 75% closeout threshold, minus what you have borrowed equals Spendable">
+  <title>How borrowing power is worked out: $10,000 of aBTC gives 65% ($6,500) borrowing capacity, 75% closeout threshold, minus what you have borrowed equals Spendable</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8D8776" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4E3AF1" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B96E12" />
+    </marker>
+    <style>
+      text { font-family: Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1038" height="288" rx="16" fill="#F8F5E6" stroke="#DDD5B8" stroke-width="1.5" />
+  <text x="56" y="44" font-size="16" font-weight="600" fill="#181818">$10,000 of aBTC</text>
+  <text x="984" y="44" text-anchor="end" font-size="14" fill="#59554B">Example weights: 65% initial / 75% closeout</text>
+  <rect x="56" y="110" width="928" height="56" rx="10" fill="#EDE8D6" stroke="#CBC2A5" stroke-width="1.5" />
+  <rect x="659" y="110" width="93" height="56" fill="#FBF0DC" />
+  <rect x="56" y="110" width="603" height="56" rx="10" fill="#4E3AF1" />
+  <rect x="649" y="110" width="10" height="56" fill="#4E3AF1" />
+  <text x="357" y="144" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">$6,500 you can borrow (65%)</text>
+  <line x1="659" y1="88" x2="659" y2="180" stroke="#4E3AF1" stroke-width="2" stroke-dasharray="4 4" />
+  <text x="659" y="80" text-anchor="middle" font-size="13" font-weight="600" fill="#3824D6">65% initial</text>
+  <line x1="752" y1="88" x2="752" y2="180" stroke="#B96E12" stroke-width="2.5" />
+  <text x="758" y="80" text-anchor="start" font-size="13" font-weight="600" fill="#B96E12">75% closeout threshold</text>
+  <text x="970" y="144" text-anchor="end" font-size="13" font-weight="500" fill="#59554B">$10,000 total</text>
+  <rect x="56" y="202" width="928" height="52" rx="10" fill="#FFFFFF" stroke="#D8D0B6" stroke-width="1.5" />
+  <text x="520" y="234" text-anchor="middle" font-size="16" font-weight="600" fill="#181818">$6,500 borrowing limit  −  what you have borrowed  =  Spendable</text>
+</svg>

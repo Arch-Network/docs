@@ -32,7 +32,7 @@ Here the repayment leg does not have to travel. Arch Network issues the dollar t
 
 Conventional on-chain liquidation is an auction: the protocol offers collateral at a discount and waits for an outside participant with capital to arrive and take it. That participant is least likely to be there in the middle of a cascade, which is the only time it matters whether they come.
 
-**The liquidation engine** does not depend on that arrival. The full sequence is in [How it works](02-how-it-works); the short version is that Arch Prime sweeps the collateral itself, clears the price exposure across roughly 60 venues, and the proceeds land as reserve in the same account archUSD is minted from — so the pool is repaid in the unit the debt was denominated in, in under three seconds, with no human in the loop.
+**The liquidation engine** does not depend on that arrival. The full sequence is in [How it works](/prime/10-how-it-works); the short version is that Arch Prime sweeps the collateral itself, clears the price exposure across roughly 60 venues, and the proceeds land as reserve in the same account archUSD is minted from — so the pool is repaid in the unit the debt was denominated in, in under three seconds, with no human in the loop.
 
 ## The scale at which all three bind
 
@@ -52,11 +52,11 @@ This is a term of business, not an architecture preference. Conservatism is not 
 
 - **It does not remove market risk.** Bitcoin can fall, a deployed strategy can be impaired, and both can happen faster than any ordering guarantee helps with.
 - **It does not guarantee a recovery price.** A closeout that does not wait for a buyer still executes into a market. What is fixed is that closeout begins on time and completes without depending on anyone's arrival. What is not fixed is the price.
-- **It does not remove the trust assumption**, it relocates it. Enforcement runs through a threshold of validators, and the validator set is operated by Arch at launch. Authority to upgrade the programs is a separate and equally real central point of failure. See [Risk overview](06-risk).
+- **It does not remove the trust assumption**, it relocates it. Enforcement runs through a threshold of validators, and the validator set is operated by Arch at launch. Authority to upgrade the programs is a separate and equally real central point of failure. See [Risk overview](/prime/13-risk).
 - **It substitutes one kind of risk for another.** A mature chain has years of adversarial operation behind it, a large validator set, and implementation bugs already found by someone else. A newer chain does not. That is a real trade.
 
 ## Related
 
-- [How it works](02-how-it-works)
-- [archUSD](04-archusd)
-- [Risk overview](06-risk)
+- [How it works](/prime/10-how-it-works)
+- [archUSD](/assets/01-archusd)
+- [Risk overview](/prime/13-risk)

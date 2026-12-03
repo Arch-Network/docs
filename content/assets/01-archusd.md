@@ -1,20 +1,17 @@
 ---
 title: archUSD
-description: archUSD is the dollar the Arch ecosystem runs on. It is issued by Arch Network, backed one-for-one by liquid USDC held off-chain in custody at BitGo and Copper, and it is the unit positions settle in and the unit client debt is denominated in.
+description: "archUSD is the dollar the Arch ecosystem runs on. It is issued by Arch Network, backed one-for-one by liquid USDC held off-chain in custody at BitGo and Copper, and it is the unit positions settle in and the unit client debt is denominated in."
 ---
-
 
 ## The mechanism
 
 One unit of archUSD exists for one dollar of reserve held with the custodians. Mint is permissionless: anyone who delivers the reserve asset can create the token, without an approval step or a relationship with Arch Prime.
 
-That is the whole instrument. archUSD wraps dollars that already arrived.
-
 ## It is not a CDP, and that has consequences
 
 A collateralized debt position works the other way around. You post a volatile asset, the system mints a dollar-denominated liability against it, and a dollar that did not previously exist enters circulation secured by collateral that can fall in value. The mint event *is* a credit event.
 
-archUSD does none of that. There is no borrower behind the token, no collateral ratio to monitor, and nothing volatile standing behind a unit. Minting archUSD does not create credit — it changes the form of a dollar that already existed somewhere else.
+archUSD does none of that. There is no borrower behind the token, no collateral ratio to monitor, and nothing volatile standing behind a unit. Minting archUSD does not create credit; it changes the form of a dollar that already existed somewhere else.
 
 Three things follow:
 
@@ -29,15 +26,17 @@ Three things follow:
 These are easy to run together and they are separate:
 
 | | What it is |
-|---|---|
+| --- | --- |
 | **Collateral** | Native Bitcoin, held as a UTXO under Taproot spending conditions |
 | **Debt** | Denominated in archUSD |
 
 An account is opened with Bitcoin. What it owes is archUSD.
 
+<!-- TBC: Widen "Collateral" row and "opened with Bitcoin" to all supported assets and align with final aBTC custody wording. -->
+
 ## Why the issuer is the network
 
-archUSD is issued at the network layer rather than by the application that lends. The party extending credit — Arch Prime — is not the party that issues the unit, and issuance is constrained by reserve delivery rather than by anyone's discretion. Units follow reserve either way.
+archUSD is issued at the network layer rather than by the application that lends. The party extending credit (Arch Prime) is not the party that issues the unit, and issuance is constrained by reserve delivery rather than by anyone's discretion. Units follow reserve either way.
 
 That separation is what makes "the ecosystem's dollar" an accurate description rather than a branding choice: it is the settlement unit for the network, not an instrument Arch Prime bolted onto its credit business.
 
@@ -47,19 +46,21 @@ archUSD is what makes the liquidation engine work without waiting for an outside
 
 The order is the point. **The dollars arrive before the units do.** The liquidation mint is the same one-for-one rule as any other mint, with Arch Prime delivering the reserve asset rather than a third party. A closeout does not expand supply beyond the reserve standing behind it, and nothing is created against a promise.
 
+<!-- TBC: Reconcile closeout order with the DeFi 2.0 narrative, which states lenders are repaid before collateral is sold. -->
+
 ## Who earns on the float
 
-The reserve earns treasury yield. That yield accrues to Arch Network and its token. It is not Arch Prime revenue, and **it does not reach the holder** — archUSD has no yield leg, and none is claimed. If you want dollar-denominated yield, that is a different instrument with a different risk profile; see [Prime Dollar](05-prime-btc-and-prime-dollar).
+The reserve earns treasury yield. That yield accrues to Arch Network and its token. It is not Arch Prime revenue, and **it does not reach the holder**: archUSD has no yield leg, and none is claimed. If you want dollar-denominated yield, that is a different instrument with a different risk profile; see [Prime Dollar](/assets/02-prime-btc-and-prime-dollar).
 
 ## Reserve risk
 
 Reserve risk is the risk that the thing standing behind the token stops standing behind it at full value, or stops being reachable on the timetable you need. It has three paths, and they fail differently:
 
 | Path | What can happen |
-|---|---|
+| --- | --- |
 | **Reserve asset** | USDC can break its own peg or become illiquid. archUSD's 1:1 accounting passes that through rather than insulating you from it. A dollar of reserve worth ninety cents backs a dollar of archUSD with ninety cents. |
 | **Custodian** | The reserve sits at BitGo and Copper. Failure, freeze or operational interruption at a custodian interrupts any path back to the reserve regardless of whether the assets are fully present. Arch Network's enforcement against Bitcoin collateral does not reach a custodied reserve. |
-| **Process** | A path back to the reserve is a process run by people and systems. It can be slower than expected, gated, or suspended under stress — which is precisely when you want it. |
+| **Process** | A path back to the reserve is a process run by people and systems. It can be slower than expected, gated, or suspended under stress, which is precisely when you want it. |
 
 Who bears it: the holder. Neither Arch Network nor Arch Prime guarantees the reserve.
 
@@ -85,6 +86,6 @@ Debt is denominated in archUSD and collateral is Bitcoin, so a discount or premi
 
 ## Related
 
-- [How it works](02-how-it-works) — where archUSD sits in borrowing and closeout
-- [Prime BTC and Prime Dollar](05-prime-btc-and-prime-dollar)
-- [Risk overview](06-risk)
+- [How it works](/prime/10-how-it-works): where archUSD sits in borrowing and closeout
+- [Prime BTC and Prime Dollar](/assets/02-prime-btc-and-prime-dollar)
+- [Risk overview](/prime/13-risk)

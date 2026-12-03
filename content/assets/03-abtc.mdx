@@ -1,0 +1,44 @@
+---
+title: aBTC
+description: "aBTC is how Bitcoin posted as collateral is represented in an Arch Prime account, and the balance that lets it count towards borrowing."
+---
+
+{/* TBC: Engineering must confirm aBTC definition and custody wording before publishing (native UTXO under Taproot spending conditions vs Arch btc-wrapper after 3 confirmations). Every custody line in these docs depends on this confirmation. */}
+
+| | aBTC |
+| --- | --- |
+| **Max init LTV** | 65% |
+| **LLTV** | 75% |
+| **Liquidation rank** | 99 (last) |
+| **Rehypothecated** | Never |
+
+Weights shown are drafts.
+
+{/* TBC: Confirm launch aBTC risk weights. */}
+
+## In and out
+
+- **Posting.** Your Bitcoin is committed to the account's spending conditions, and aBTC appears in the account.
+- **Withdrawing.** When health permits, the Bitcoin is released to an address you choose.
+
+<div className="my-6">
+  <DocImage
+    lightSrc="/diagrams/dg-18-abtc-lifecycle-light.svg"
+    darkSrc="/diagrams/dg-18-abtc-lifecycle-dark.svg"
+    alt="aBTC lifecycle: Bitcoin in your wallet, Committed to spending conditions, Shown as aBTC in your account, Withdrawn when health permits"
+  />
+</div>
+
+{/* TBC: Confirm DG-18 labels once aBTC custody wording is finalized. */}
+
+## What does not hold
+
+- **aBTC is not Prime BTC.** [Prime BTC](/assets/02-prime-btc-and-prime-dollar) carries strategy exposure as well as Bitcoin's price.
+- **aBTC is not a claim on a custodian.**
+
+{/* TBC: Confirm whether "aBTC is not a claim on a custodian" and "aBTC is not wrapped Bitcoin" hold once engineering confirms custody architecture. */}
+
+## Related
+
+- [How it works](/prime/10-how-it-works)
+- [Custody and transparency](/prime/17-custody-and-transparency)
